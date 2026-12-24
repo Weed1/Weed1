@@ -262,7 +262,7 @@ def button(t, sfx, name, label, primary):
 
 def main_quest(t, sfx):
     C = THEMES[t]
-    s = Svg(W, "Main Quest: PT Vorreon Digital Nusantara, co-founder and Commissioner, since December 2026.")
+    s = Svg(W, "Main Quest: PT Vorreon Digital Nusantara, Founder and Commissioner, since December 2026.")
     px, right_w = 32, 200
     maxw = W - px * 2 - right_w - 28
     y = 52
@@ -278,7 +278,7 @@ def main_quest(t, sfx):
     y += 42
     s.text(px, y, "PT Vorreon Digital Nusantara", CZ7, 28, C["strong"])
     y += 32
-    desc = ("Co-founder and Commissioner. A company from Batam for cloud VPS, "
+    desc = ("Founder and Commissioner. A company from Batam for cloud VPS, "
             "software, networking and IoT.")
     for line in wrap(desc, G4, 17, maxw):
         s.text(px, y, line, G4, 17, C["body"])
@@ -316,6 +316,7 @@ def board(t, sfx):
         ("ON THE ROAD", "in progress", C["active"], [
             ("Goethe B1", "German tongue to level B1. The trial is taken; the scroll of results is on its way.", "Deutsch · 2026"),
             ("yanurfillah.com", "My own quest board, served by nginx and a tiny Python counter in Docker.", "Website · Docker"),
+            ("The Forge", "Personal, non-commercial tools: Argus, Panoptes, Greyfog, Mail Server, Arkheion, Talos and Deutsch lernen.", "7 projects · private repositories"),
         ]),
         ("LEGENDS", "completed", C["accent"], [
             ("NOC · Filltech", "Two years on watch: resolving incidents, tending routers, switches, VLANs and BGP.", "January 2025 to December 2026"),

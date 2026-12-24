@@ -14,14 +14,14 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/main-quest-dark.svg">
-    <img src="assets/main-quest-light.svg" width="100%" alt="Main Quest: PT Vorreon Digital Nusantara. Co-founder and Commissioner. A company from Batam for cloud VPS, software, networking and IoT. On the road since December 2026.">
+    <img src="assets/main-quest-light.svg" width="100%" alt="Main Quest: PT Vorreon Digital Nusantara. Founder and Commissioner. A company from Batam for cloud VPS, software, networking and IoT. On the road since December 2026.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/quest-board-dark.svg">
-    <img src="assets/quest-board-light.svg" width="100%" alt="The Quest Board. Rumours: none yet. On the road: Goethe B1 and yanurfillah.com. Legends: Network Operation Center at PT. Filltech Antar Nusa (January 2025 to December 2026), MikroTik MTCINE, LKS IT Network and System Administration, and the Catatan field notes.">
+    <img src="assets/quest-board-light.svg" width="100%" alt="The Quest Board. Rumours: none yet. On the road: Goethe B1, yanurfillah.com, and The Forge: seven personal, non-commercial projects in private repositories (Argus, Panoptes, Greyfog, Mail Server, Arkheion, Talos, Deutsch lernen). Legends: Network Operation Center at PT. Filltech Antar Nusa (January 2025 to December 2026), MikroTik MTCINE, LKS IT Network and System Administration, and the Catatan field notes.">
   </picture>
 </p>
 
