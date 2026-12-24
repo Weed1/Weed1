@@ -183,13 +183,13 @@ def hero(t, sfx):
     s.rich(x0, y, [("I am ", GI, C["soft"]), ("Yam", G6, C["strong"]),
                    (" (@Weed1), Network Warden of Batam.", GI, C["soft"])], 21)
     y += 34
-    bio = ("Day to day I serve in the Network Operation Center: watching the paths, "
+    bio = ("For two years I stood watch in a Network Operation Center: watching the paths, "
            "diagnosing outages, and keeping routers and switches loyal to their orders.")
     for line in wrap(bio, G4, 17, maxw):
         s.text(x0, y, line, G4, 17, C["body"])
         y += 25
     y += 6
-    s.text(x0, y, "Batam, Indonesia  ·  Guild: PT. Filltech Antar Nusa  ·  yanurfillah.com", G4, 15, C["muted"])
+    s.text(x0, y, "Batam, Indonesia  ·  Guild: PT Vorreon Digital Nusantara  ·  yanurfillah.com", G4, 15, C["muted"])
     s.end()
     y += 40
     s.group(delay=0.6)
@@ -262,7 +262,7 @@ def button(t, sfx, name, label, primary):
 
 def main_quest(t, sfx):
     C = THEMES[t]
-    s = Svg(W, "Main Quest: Network Operation Center at PT. Filltech Antar Nusa, since January 2025.")
+    s = Svg(W, "Main Quest: PT Vorreon Digital Nusantara, co-founder and Commissioner, since December 2026.")
     px, right_w = 32, 200
     maxw = W - px * 2 - right_w - 28
     y = 52
@@ -276,10 +276,10 @@ def main_quest(t, sfx):
     s.add(f'<polygon points="{" ".join(pts)}" fill="{C["accent"]}"/>')
     s.text(px + 20, y, "MAIN QUEST", CZ5, 12, C["accent"], ls=2.9)
     y += 42
-    s.text(px, y, "Network Operation Center", CZ7, 28, C["strong"])
+    s.text(px, y, "PT Vorreon Digital Nusantara", CZ7, 28, C["strong"])
     y += 32
-    desc = ("Network Warden at PT. Filltech Antar Nusa. Watching network availability, "
-            "resolving incidents, and tending routers, switches, VLANs and BGP.")
+    desc = ("Co-founder and Commissioner. A company from Batam for cloud VPS, "
+            "software, networking and IoT.")
     for line in wrap(desc, G4, 17, maxw):
         s.text(px, y, line, G4, 17, C["body"])
         y += 25
@@ -295,7 +295,7 @@ def main_quest(t, sfx):
     s.add(f'<rect x="{rx}" y="{ry+12}" width="{right_w}" height="3" rx="1.5" fill="{C["active"]}"/>')
     s.add(f'<g clip-path="url(#bar)"><rect class="sw" x="{rx}" y="{ry+12}" width="60" height="3" fill="url(#glow)"/></g>')
     s.text(rx, ry + 42, "ON THE ROAD", CZ7, 15, C["active"], ls=1.8)
-    s.text(rx, ry + 66, "January 2025 to present", G4, 15, C["muted"])
+    s.text(rx, ry + 66, "December 2026 to present", G4, 15, C["muted"])
     s.end()
     h = max(h, ry + 66 + 34)
     s.parts.insert(0, f'<rect x="0.5" y="0.5" width="{W-1}" height="{h-1:.0f}" rx="12" fill="{C["qtint"]}" stroke="{C["accent"]}"/>')
@@ -314,11 +314,11 @@ def board(t, sfx):
     cols = [
         ("RUMOURS", "planned", C["planned"], []),
         ("ON THE ROAD", "in progress", C["active"], [
-            ("Vorreon Digital", "A company I co-founded in Batam. I serve as its Commissioner.", "Company · since December 2026"),
             ("Goethe B1", "German tongue to level B1. The trial is taken; the scroll of results is on its way.", "Deutsch · 2026"),
             ("yanurfillah.com", "My own quest board, served by nginx and a tiny Python counter in Docker.", "Website · Docker"),
         ]),
         ("LEGENDS", "completed", C["accent"], [
+            ("NOC · Filltech", "Two years on watch: resolving incidents, tending routers, switches, VLANs and BGP.", "January 2025 to December 2026"),
             ("MikroTik MTCINE", "Certified Inter-Networking Engineer, sealed September 2025.", "MikroTik · valid to 2028"),
             ("LKS · IT Network", "Student skills competition in IT Network and System Administration.", "January 2024 to November 2025"),
             ("Catatan", "Field notes: DNS, DHCP and static IP on RHEL, Windows Server Core, Cisco, Ansible.", "Repository · public"),

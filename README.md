@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="The Adventurer's Ledger. Hail, traveller. I am Yam (@Weed1), Network Warden of Batam. Day to day I serve in the Network Operation Center: watching the paths, diagnosing outages, and keeping routers and switches loyal to their orders. Tongues: Indonesia (native), English (good), Deutsch (B1, Goethe).">
+    <img src="assets/hero-light.svg" width="100%" alt="The Adventurer's Ledger. Hail, traveller. I am Yam (@Weed1), Network Warden of Batam. For two years I stood watch in a Network Operation Center: watching the paths, diagnosing outages, and keeping routers and switches loyal to their orders. Tongues: Indonesia (native), English (good), Deutsch (B1, Goethe).">
   </picture>
 </p>
 
@@ -14,14 +14,14 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/main-quest-dark.svg">
-    <img src="assets/main-quest-light.svg" width="100%" alt="Main Quest: Network Operation Center. Network Warden at PT. Filltech Antar Nusa, watching network availability, resolving incidents, and tending routers, switches, VLANs and BGP. On the road since January 2025.">
+    <img src="assets/main-quest-light.svg" width="100%" alt="Main Quest: PT Vorreon Digital Nusantara. Co-founder and Commissioner. A company from Batam for cloud VPS, software, networking and IoT. On the road since December 2026.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/quest-board-dark.svg">
-    <img src="assets/quest-board-light.svg" width="100%" alt="The Quest Board. Rumours: none yet. On the road: PT Vorreon Digital Nusantara (co-founder and Commissioner, since December 2026), Goethe B1 and yanurfillah.com. Legends: MikroTik MTCINE, LKS IT Network and System Administration, and the Catatan field notes.">
+    <img src="assets/quest-board-light.svg" width="100%" alt="The Quest Board. Rumours: none yet. On the road: Goethe B1 and yanurfillah.com. Legends: Network Operation Center at PT. Filltech Antar Nusa (January 2025 to December 2026), MikroTik MTCINE, LKS IT Network and System Administration, and the Catatan field notes.">
   </picture>
 </p>
 
