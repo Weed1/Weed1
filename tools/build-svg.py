@@ -316,12 +316,12 @@ def board(t, sfx):
         ("ON THE ROAD", "in progress", C["active"], [
             ("Goethe B1", "German tongue to level B1. The trial is taken; the scroll of results is on its way.", "Deutsch · 2026"),
             ("yanurfillah.com", "My own quest board, served by nginx and a tiny Python counter in Docker.", "Website · Docker"),
-            ("The Forge", "Personal, non-commercial tools: Argus, Panoptes, Greyfog, Mail Server, Arkheion, Talos and Deutsch lernen.", "7 projects · private repositories"),
+            ("Projects", "Personal, non-commercial tools: Argus, Panoptes, Greyfog, Mail Server, Arkheion, Talos and Deutsch lernen.", "7 projects · private repositories"),
         ]),
         ("LEGENDS", "completed", C["accent"], [
             ("NOC · Filltech", "Two years on watch: resolving incidents, tending routers, switches, VLANs and BGP.", "January 2025 to December 2026"),
             ("MikroTik MTCINE", "Certified Inter-Networking Engineer, sealed September 2025.", "MikroTik · valid to 2028"),
-            ("LKS · IT Network", "Student skills competition in IT Network and System Administration.", "January 2024 to November 2025"),
+            ("InaSkills · ITNSA", "National skills competition in IT Network Systems Administration.", "January 2024 to November 2025"),
             ("Catatan", "Field notes: DNS, DHCP and static IP on RHEL, Windows Server Core, Cisco, Ansible.", "Repository · public"),
         ]),
     ]
@@ -382,11 +382,11 @@ def board(t, sfx):
 
 def duo(t, sfx):
     C = THEMES[t]
-    s = Svg(W, "Trophies: MTCNA, MTCRE, LKS, MTCINE. Satchel of tools and skills.")
+    s = Svg(W, "Trophies: MTCNA, MTCRE, InaSkills, MTCINE. Satchel of tools and skills.")
     gap, pad = 24, 24
     cw = (W - gap) / 2
     s.text(pad, 40, "TROPHIES", CZ7, 16, C["strong"], ls=1.9)
-    trophies = [("I", "MTCNA", "2022"), ("II", "MTCRE", "2023"), ("III", "LKS", "2024 – 2025"), ("IV", "MTCINE", "2025")]
+    trophies = [("I", "MTCNA", "2022"), ("II", "MTCRE", "2023"), ("III", "InaSkills", "2024 – 2025"), ("IV", "MTCINE", "2025")]
     tw = (cw - pad * 2) / 4
     ty = 64
     for i, (num, name, yr) in enumerate(trophies):

@@ -21,7 +21,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/quest-board-dark.svg">
-    <img src="assets/quest-board-light.svg" width="100%" alt="The Quest Board. Rumours: none yet. On the road: Goethe B1, yanurfillah.com, and The Forge: seven personal, non-commercial projects in private repositories (Argus, Panoptes, Greyfog, Mail Server, Arkheion, Talos, Deutsch lernen). Legends: Network Operation Center at PT. Filltech Antar Nusa (January 2025 to December 2026), MikroTik MTCINE, LKS IT Network and System Administration, and the Catatan field notes.">
+    <img src="assets/quest-board-light.svg" width="100%" alt="The Quest Board. Rumours: none yet. On the road: Goethe B1, yanurfillah.com, and Projects: seven personal, non-commercial projects in private repositories (Argus, Panoptes, Greyfog, Mail Server, Arkheion, Talos, Deutsch lernen). Legends: Network Operation Center at PT. Filltech Antar Nusa (January 2025 to December 2026), MikroTik MTCINE, InaSkills IT Network Systems Administration (ITNSA), and the Catatan field notes.">
   </picture>
 </p>
 
@@ -32,6 +32,6 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/trophies-satchel-dark.svg">
-    <img src="assets/trophies-satchel-light.svg" width="100%" alt="Trophies: MTCNA (2022), MTCRE (2023), LKS (2024 to 2025), MTCINE (2025). Satchel: MikroTik RouterOS, BGP, OSPF, VLAN, FTTH OLT/ONT, Proxmox VE, Docker, Nginx, Debian, RHEL, Windows Server, Bash, PowerShell, Ansible, Cisco IOS.">
+    <img src="assets/trophies-satchel-light.svg" width="100%" alt="Trophies: MTCNA (2022), MTCRE (2023), InaSkills (2024 to 2025), MTCINE (2025). Satchel: MikroTik RouterOS, BGP, OSPF, VLAN, FTTH OLT/ONT, Proxmox VE, Docker, Nginx, Debian, RHEL, Windows Server, Bash, PowerShell, Ansible, Cisco IOS.">
   </picture>
 </p>
